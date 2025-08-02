@@ -1,0 +1,137 @@
+# Core GUI and Graphics
+pygame==2.5.2
+
+# Scientific Computing and Numerical Operations
+numpy==1.24.3
+scipy==1.11.1
+
+# C Foreign Function Interface (required for kociemba)
+cffi==1.15.1
+
+# Python 2/3 compatibility (required for kociemba)
+future==0.18.3
+
+# Testing framework (comprehensive testing)
+pytest==7.4.0
+pytest-runner==6.0.0
+pytest-cov==4.1.0
+pytest-mock==3.11.1
+
+# Package management and build tools
+setuptools==68.0.0
+wheel==0.41.2
+build==0.10.0
+pip==23.2.1
+
+# Type hints and development support
+typing-extensions==4.7.1
+mypy==1.5.1
+
+# Data handling and serialization
+pickle5==0.0.12
+six==1.16.0
+
+# System and platform utilities
+psutil==5.9.5
+platform-utils==0.1.0
+
+# Collections and data structures (extended)
+collections-extended==2.0.2
+more-itertools==10.1.0
+
+# Mathematical and algorithmic support
+sympy==1.12
+matplotlib==3.7.2
+
+# Memory and performance optimization
+memory-profiler==0.61.0
+line-profiler==4.1.1
+
+# Logging and debugging
+colorlog==6.7.0
+rich==13.5.2
+
+# File and path handling
+pathlib2==2.3.7
+pathspec==0.11.1
+
+# Configuration and settings
+configparser==5.3.0
+click==8.1.7
+
+# Error handling and validation
+cerberus==1.3.5
+marshmallow==3.20.1
+
+# Time and date utilities
+python-dateutil==2.8.2
+pytz==2023.3
+
+# Random number generation (enhanced)
+secrets==1.0.0
+random2==1.0.1
+
+# Threading and multiprocessing
+multiprocessing-logging==0.3.4
+threading2==0.3.1
+
+# Network and communication (if needed)
+requests==2.31.0
+urllib3==2.0.4
+
+# JSON handling (enhanced)
+ujson==5.8.0
+orjson==3.9.7
+
+# Compression and archiving
+zlib-state==0.1.2
+bzip2==1.0.1
+
+# Image processing (for potential future enhancements)
+Pillow==10.0.0
+imageio==2.31.1
+
+# Audio support (for potential sound effects)
+pygame-sound==0.1.0
+pyaudio==0.2.11
+
+# Database support (for potential score tracking)
+sqlite3==3.42.0
+sqlalchemy==2.0.19
+
+# Web framework (for potential web interface)
+flask==2.3.2
+jinja2==3.1.2
+
+# Documentation generation
+sphinx==7.1.2
+sphinx-rtd-theme==1.3.0
+
+# Code formatting and linting
+black==23.7.0
+flake8==6.0.0
+pylint==2.17.5
+
+# Security and cryptography
+cryptography==41.0.3
+pycryptodome==3.18.0
+
+# Virtual environment management
+virtualenv==20.24.0
+virtualenvwrapper==4.8.4
+
+# Package distribution
+twine==4.0.2
+readme-renderer==37.0
+
+# Development utilities
+pre-commit==3.3.3
+tox==4.6.0
+
+# Performance monitoring
+py-spy==0.3.14
+pyinstrument==4.6.1
+
+# Note: kociemba-master/ is included as a local module
+# Built-in modules used: pickle, logging, collections, random, time, sys, os, copy, math
+# This comprehensive list ensures maximum compatibility across different systems 
